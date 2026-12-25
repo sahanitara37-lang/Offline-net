@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08172b">
+<title>OFFLINE NET</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brandmark">◉</div>
+  <div><h1>OFFLINE NET</h1><p>Your Internet. Saved for Later.</p></div>
+  <span id="status" class="status">OFFLINE READY</span>
+</header>
+<main>
+  <section class="hero">
+    <div><small>YOUR OFFLINE LIBRARY</small><div class="big" id="count">0 ITEMS</div><p>Save useful text, links and files while connected. Open saved items later without internet.</p></div>
+    <div class="orb">↓</div>
+  </section>
+  <section class="stats">
+    <div><small>SAVED ITEMS</small><strong id="items">0</strong></div>
+    <div><small>STORAGE USED</small><strong id="storage">0 KB</strong></div>
+  </section>
+  <section class="panel">
+    <h2>＋ Save new content</h2>
+    <label>Title<input id="title" placeholder="e.g. Science notes"></label>
+    <label>Type<select id="kind"><option value="note">Text / Notes</option><option value="link">Website link (bookmark)</option></select></label>
+    <label id="contentLabel">Content<textarea id="content" rows="5" placeholder="Paste article text, notes or useful information here..."></textarea></label>
+    <label id="urlLabel" class="hidden">Website URL<input id="url" type="url" placeholder="https://example.com"></label>
+    <button id="save">SAVE OFFLINE</button>
+    <p class="hint">Tip: For a website, use its Share or Copy option and save important text here. A link bookmark alone does not save the live webpage.</p>
+  </section>
+  <section class="panel">
+    <div class="listhead"><h2>My downloads</h2><button class="subtle" id="filePick">＋ Add file</button><input id="file" type="file" hidden></div>
+    <div id="list" class="list"><p class="empty">Nothing saved yet. Add your first note or file.</p></div>
+  </section>
+  <p class="foot">OFFLINE NET stores content on this device. It cannot provide live internet, WhatsApp messaging, live search or new streaming when disconnected.</p>
+</main>
+<dialog id="viewer"><div class="dialoghead"><h2 id="viewTitle"></h2><button id="close">✕</button></div><pre id="viewBody"></pre></dialog>
+<script src="app.js"></script>
+</body></html>
